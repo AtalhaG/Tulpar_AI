@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model ağırlıkları (Roboflow'dan / eğitimden indirilir; boyutları büyüktür)
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# Kamera kalibrasyonu (tools/calibrate_camera.py üretir; cihaza özeldir)
+config/camera_calib.npz
+
+# Roboflow indirme geçici/deneme klasörleri
+veri/_roboflow_tmp/
+veri/_roboflow/
+
+# Ham veri (Kaggle/Roboflow zip'leri vb. - büyük, repoya dahil değil)
+veri/_ham/
+
+# Veri seti görüntüleri/etiketleri (Roboflow'dan indirilir; yarışma dağıtımına dahil değil)
+veri/images/train/
+veri/images/val/
+veri/labels/train/
+veri/labels/val/
+
+# IDE / işletim sistemi
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Üçüncü taraf AI asistan skill'leri / yerel araç ayarları (public repoya dahil değil)
+.agents/
+.claude/
+skills/
+skills-lock.json
+
+# Gizli bilgiler (API anahtarları vb.)
+.env
+.env.*
+*.key
+*.pem
+
+# Görseller / videolar / arşivler (repoya hiçbir medya dosyası yüklenmez)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.webp
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+*.7z
+runs/
